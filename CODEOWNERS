@@ -1,0 +1,12 @@
+* @coopnorge/xyz
+
+Dockerfile @coopnorge/github-review-bots @coopnorge/xyz
+go.mod @coopnorge/github-review-bots @coopnorge/xyz
+go.sum @coopnorge/github-review-bots @coopnorge/xyz
+vendor @coopnorge/github-review-bots @coopnorge/xyz
+pyproject.toml @coopnorge/github-review-bots @coopnorge/xyz
+poetry.lock @coopnorge/github-review-bots @coopnorge/xyz
+
+/CODEOWNERS @coopnorge/xyz
+.github/workflows/security-* @coopnorge/xyz
+
